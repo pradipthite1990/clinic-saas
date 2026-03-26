@@ -10,5 +10,7 @@ namespace ClinicApp.API.Data
         public DbSet<Doctor> Doctors { get; set; }
 
         public DbSet<Appointment> Appointments { get; set; }
+
+        public DbSet<Invoice> Invoices { get; set; }
     }
 }
